@@ -1,0 +1,10 @@
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+.Xil/
+*.bit
+*.log
+*.jou
+sim/build/
+.DS_Store
