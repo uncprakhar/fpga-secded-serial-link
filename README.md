@@ -1,8 +1,7 @@
 # fpga-secded-serial-link
 
 Verilog for a small error-correcting serial link on a Basys3 board (Artix-7).
-
-You set a 4-bit command on the switches and press the centre button. The
+The user sets a 4-bit command on the switches and presses the centre button. The
 command gets encoded with an extended Hamming (8,4) code, we XOR an error
 pattern into it (also set on the switches), and it is sent one bit at a time
 over a single wire to a receiver on the same board. The receiver corrects one
