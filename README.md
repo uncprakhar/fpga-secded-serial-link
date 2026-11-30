@@ -8,7 +8,7 @@ pattern into it (also set on the switches), and it is sent one bit at a time
 over a single wire to a receiver on the same board. The receiver corrects one
 flipped bit, rejects two, and if the command is accepted the LEDs change mode.
 
-Aarav Agarwal and I did this over several labs of COL215 (Digital Logic and
+Aarav Agarwal and Prakhar Singh did this over several labs of COL215 (Digital Logic and
 System Design) at IIT Delhi in 2026. Each lab reused the modules from the
 earlier ones without changing them, which is why the code is split by stage.
 
